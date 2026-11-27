@@ -1,6 +1,7 @@
-# SDRPP-PC for 1.3.0 (and now 1.3.2!)
-SDR++ Plugin Creator for 1.3.0 is a simple Python command-line tool that builds SDR++ plugins from C++ source with minimal setup.
+# SDRPP-PC
+SDR++ Plugin Creator is a simple Python command-line tool that builds SDR++ plugins from C++ source with minimal setup.
 
+SDRPP-PC Is best used on 1.3.2 or 1.3.0, others have not been tested yet.
 
 # System Requirements:
 
