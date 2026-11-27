@@ -919,11 +919,9 @@ def main():
         print("\nCancelled.")
     except SystemExit as e:
         if interactive:
-            input("\nPress Enter to exit")
+            input("\nPress Enter to finish")
         raise e
     if interactive:
-        input("\nPress Enter to exit")
-
-
+        input("\nPress Enter to finish")
 if __name__ == "__main__":
     main()
